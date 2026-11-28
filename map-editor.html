@@ -160,7 +160,7 @@ function areaEntries(id) {
 const map = () => db.maps[mapId];
 const insideTbl = () => ((db.inside = db.inside || {})[mapId] = db.inside[mapId] || {});
 const parentOf = p => insideTbl()[p] || "";
-// The boxes a place is drawn with: its own, else its parent's, else the grandparent's ...
+
 function effBoxes(p) {
   for (let i = 0, q = p; q && i < 5; i++, q = parentOf(q)) { const b = boxes(mapId, q); if (b.length) return b; }
   return [];
