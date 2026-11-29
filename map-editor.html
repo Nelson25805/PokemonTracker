@@ -217,7 +217,7 @@ function renderList() {
     li.className = (d || inh ? "done " : "") + (inh ? "inherit " : "") + (tree ? "tree " : "") + (stale ? "stale " : "") + (p === place ? "sel " : "") + (hoverNames.has(p) ? "hov" : "");
     li.dataset.p = p;
     li.onclick = () => { place = p; selBox = null; poly = null; renderList(); renderBoxes(); };
-    // hovering a list entry outlines all of its boxes on the map
+    
     li.onpointerenter = () => { const b = boxes(mapId, p); if (b.length) showOutline(b); };
     li.onpointerleave = () => clearHover();
     ul.append(li);
