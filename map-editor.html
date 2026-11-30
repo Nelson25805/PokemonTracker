@@ -235,7 +235,7 @@ function renderBoxes() {
   if (!m.w) return;
   const editing = $("#tool").value === "edit";
   if (selBox !== null && (!place || selBox >= boxes(mapId, place).length)) selBox = null;
-  const shapes = [];                                                  // circles, triangles, lines, polygons: drawn as one SVG on top
+  const shapes = [];                                                  
   const add = (b, cls, icon) => {
     if (Maps.isShape(b)) { shapes.push([b, cls]); return; }
     const i = document.createElement("i"); i.className = cls;
