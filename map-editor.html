@@ -239,7 +239,7 @@ function renderBoxes() {
   const add = (b, cls, icon) => {
     if (Maps.isShape(b)) { shapes.push([b, cls]); return; }
     const i = document.createElement("i"); i.className = cls;
-    const [x, y, w, h] = icon ? [b[0] - 1, b[1] - 1, b[2] + 2, b[3] + 2] : b;      // the icon is 1px larger than the tree's box on every side
+    const [x, y, w, h] = icon ? [b[0] - 1, b[1] - 1, b[2] + 2, b[3] + 2] : b;      
     Object.assign(i.style, { left: x / m.w * 100 + "%", top: y / m.h * 100 + "%", width: w / m.w * 100 + "%", height: h / m.h * 100 + "%" });
     if (icon) i.style.backgroundImage = `url(${Maps.honeyIcon})`;
     ov.append(i);
