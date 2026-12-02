@@ -266,7 +266,7 @@ const svgOf = (b, cls) => b[0] === "e"
 
 // ---- Edit tool: handles, picking, move / resize ----
 const isPoly = b => Maps.isShape(b) && b[0] === "p";
-// The 8 resize handles around a box / shape: [key, x, y]. Key letters say which edges move (n s e w).
+
 function bboxHandles(b) {
   const [x, y, w, h] = Maps.bbox(b), mx = x + w / 2, my = y + h / 2, x1 = x + w, y1 = y + h;
   return [["nw", x, y], ["n", mx, y], ["ne", x1, y], ["e", x1, my], ["se", x1, y1], ["s", mx, y1], ["sw", x, y1], ["w", x, my]];
