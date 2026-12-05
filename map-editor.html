@@ -396,7 +396,7 @@ function editMove(e) {
     if (k.includes("s")) y1 = sy(p[1]);
     if (x1 - x0 < mn) { if (k.includes("w")) x0 = x1 - mn; else if (k.includes("e")) x1 = x0 + mn; }
     if (y1 - y0 < mn) { if (k.includes("n")) y0 = y1 - mn; else if (k.includes("s")) y1 = y0 + mn; }
-    if (e.shiftKey && k.length === 2 && ow > 0 && oh > 0) {            // corner + Shift: keep the proportions
+    if (e.shiftKey && k.length === 2 && ow > 0 && oh > 0) {            
       const s = Math.max((x1 - x0) / ow, (y1 - y0) / oh), nw = ow * s, nh = oh * s;
       if (k.includes("w")) x0 = ox + ow - nw; else x1 = ox + nw;
       if (k.includes("n")) y0 = oy + oh - nh; else y1 = oy + nh;
