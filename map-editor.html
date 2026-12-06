@@ -475,7 +475,7 @@ function clearHover() {
 function hitsAt(fx, fy) {
   const m = map(), x = fx * m.w, y = fy * m.h, merged = new Map();
   for (const [p, all] of areaEntries(mapId)) {
-    const pad = isTree(mapId, p) ? 1 : 0;                            // a tree's icon is 1px bigger than its box, so hover covers the whole icon
+    const pad = isTree(mapId, p) ? 1 : 0;                     
     if (!all.some(b => Maps.inBox(b, x, y, pad))) continue;
     const sig = JSON.stringify([...all].sort());
     if (!merged.has(sig)) merged.set(sig, { names: [], boxes: all });
