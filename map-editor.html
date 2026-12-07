@@ -495,7 +495,7 @@ function hover(e) {
   showOutline(hits.flatMap(h => h.boxes));
   const names = hits.flatMap(h => h.names);
   const next = new Set(names);
-  if (names.length !== hoverNames.size || names.some(n => !hoverNames.has(n))) {      // highlight the matching list rows
+  if (names.length !== hoverNames.size || names.some(n => !hoverNames.has(n))) {
     hoverNames = next;
     document.querySelectorAll("#list li").forEach(li => li.classList.toggle("hov", next.has(li.dataset.p)));
   }
