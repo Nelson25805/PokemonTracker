@@ -506,7 +506,7 @@ function hover(e) {
     return `<b>${esc(label)}</b>${extra} · ${n} box${n === 1 ? "" : "es"}${sel ? " · selected" : ""}`;
   }).join("<br>") + (rest > 0 ? `<br><small>+${rest} more here</small>` : "");
   tip.style.left = fx * 100 + "%"; tip.style.top = fy * 100 + "%";
-  const h = fx < 0.3 ? "0" : fx > 0.7 ? "-100%" : "-50%";                          // keep the tooltip inside the map
+  const h = fx < 0.3 ? "0" : fx > 0.7 ? "-100%" : "-50%";                          
   tip.style.transform = fy < 0.25 ? `translate(${h}, 16px)` : `translate(${h}, calc(-100% - 8px))`;
   tip.hidden = false;
 }
