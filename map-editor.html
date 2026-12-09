@@ -573,7 +573,7 @@ function snapPt(p, step = 1, skip = null) {
 }
 // What the selected tool draws between two pointer positions: a box, ["e", x, y, w, h], ["p", x1, y1, ...] or null (nothing yet).
 function shapeOf(tool, a, b, ed) {
-  if (tool === "line") {                                              // a strip of the chosen thickness along the dragged line
+  if (tool === "line") {                                              
     const A = snapPt(a, 0.5), B = snapPt(b, 0.5), dx = B[0] - A[0], dy = B[1] - A[1], len = Math.hypot(dx, dy);
     if (len < 1) return null;
     const t = Math.max(0.5, Number($("#thick").value) || 3) / 2, nx = -dy / len * t, ny = dx / len * t, r = v => Math.round(v * 10) / 10;
