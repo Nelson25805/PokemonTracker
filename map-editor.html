@@ -588,7 +588,7 @@ function shapeOf(tool, a, b, ed) {
   }
   return box;
 }
-const curTool = () => (isTree(mapId, place) ? "box" : $("#tool").value);   // a honey tree is always one box
+const curTool = () => (isTree(mapId, place) ? "box" : $("#tool").value); 
 
 // Two pointer positions -> a box [x, y, w, h] in whole image pixels.
 // Grid 0: the corners as dragged. Grid > 0: whole tiles of that size (decimals allowed) from the offset. Each EDGE is rounded
