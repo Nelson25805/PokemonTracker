@@ -602,7 +602,7 @@ function boxOf(a, b, ed) {
   }
   x0 = Math.round(x0); x1 = Math.round(x1); y0 = Math.round(y0); y1 = Math.round(y1);
   if (ed && $("#edgesnap").checked) {
-    const t = 6 / zoom();                                              // about 6 screen pixels, whatever the zoom
+    const t = 6 / zoom();                                             
     x0 = nearest(x0, ed[0], t); x1 = nearest(x1, ed[0], t); y0 = nearest(y0, ed[1], t); y1 = nearest(y1, ed[1], t);
   }
   x0 = Math.max(0, x0); y0 = Math.max(0, y0); x1 = Math.min(m.w, x1); y1 = Math.min(m.h, y1);
