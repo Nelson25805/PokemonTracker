@@ -613,7 +613,7 @@ function boxOf(a, b, ed) {
 
 $("#stage").addEventListener("pointerdown", e => {
   const r = $("#stage").getBoundingClientRect();
-  if (e.shiftKey) {                                   // Shift + click: select the marked location under the pointer instead of drawing
+  if (e.shiftKey) {                                 
     const hits = hitsAt((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
     if (hits.length) {
       const pick = hits[0].names.includes(place) && hits[0].names.length > 1 ? hits[0].names.find(n => n !== place) : hits[0].names[0];
