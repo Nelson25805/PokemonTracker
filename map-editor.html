@@ -622,7 +622,7 @@ $("#stage").addEventListener("pointerdown", e => {
     }
     return;
   }
-  if (e.altKey) {                                     // Alt + click: delete the selected location's box under the pointer
+  if (e.altKey) {                                   
     if (!place || !map().w) return;
     const m = map(), x = (e.clientX - r.left) / r.width * m.w, y = (e.clientY - r.top) / r.height * m.h;
     const list = boxes(mapId, place).slice(), pad = isTree(mapId, place) ? 1 : 0;
