@@ -637,7 +637,7 @@ $("#stage").addEventListener("pointerdown", e => {
     }
     return;
   }
-  if ($("#tool").value === "edit") { if (map().w) editDown(e); return; }   // Edit tool: pick / move / resize
+  if ($("#tool").value === "edit") { if (map().w) editDown(e); return; }
   if (!place) { $("#msg").textContent = "Pick a location from the list first."; return; }
   if (!map().w) return;
   const tool = curTool(), p = pos(e);
