@@ -768,7 +768,7 @@ function addVertex(p) {
   (poly = poly || { pts: [], cur: null }).pts.push(snapPt(p));
   poly.cur = null; renderBoxes();
 }
-$("#stage").addEventListener("dblclick", () => {                      // double-click closes (its two clicks each added a point: drop the duplicates)
+$("#stage").addEventListener("dblclick", () => {                    
   if (!poly) return;
   const same = (a, b) => a && b && a[0] === b[0] && a[1] === b[1];
   while (poly.pts.length > 1 && same(poly.pts[poly.pts.length - 1], poly.pts[poly.pts.length - 2])) poly.pts.pop();
