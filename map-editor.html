@@ -785,7 +785,7 @@ $("#polyundo").onclick = () => { if (!poly) return; poly.pts.pop(); if (!poly.pt
 $("#round").onclick = () => {
   if (!place || isTree(mapId, place)) return;
   const l = boxes(mapId, place); if (!l.length) return;
-  const toRound = l.some(b => !Maps.isShape(b));                       // any plain box: make boxes round; all round already: back to boxes
+  const toRound = l.some(b => !Maps.isShape(b));                      
   setBoxes(mapId, place, l.map(b => (toRound ? (Maps.isShape(b) ? b : ["e", ...b]) : (b[0] === "e" ? b.slice(1) : b))));
   persist(); renderBoxes(); renderList(); clearHover();
 };
