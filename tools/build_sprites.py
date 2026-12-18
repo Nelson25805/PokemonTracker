@@ -87,7 +87,7 @@ def fetch(job):
                     tmp = dest + ".part"
                     with open(tmp, "wb") as f:
                         f.write(data)
-                    os.replace(tmp, dest)          # no half-written files if interrupted
+                    os.replace(tmp, dest)          
                     if url_png == alt:
                         FALLBACK_USED.append(dest)
                     return None
