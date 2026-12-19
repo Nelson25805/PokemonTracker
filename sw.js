@@ -4,7 +4,7 @@
 //   Images and fonts (assets/*)             cache-first, cached once shown.   Everything else (other sites, test.html, tests/) is untouched.
 // Bump ASSET_CACHE when replacing an existing image or font in place (same name). Bump SHELL_CACHE only to purge deleted / renamed files.
 const SHELL_CACHE = "pokedex-shell-v3";
-const ASSET_CACHE = "pokedex-assets-v2";
+const ASSET_CACHE = "pokedex-assets-v5";
 
 const SHELL = [
   "./", "index.html", "home.html", "manifest.webmanifest", "css/style.css",
