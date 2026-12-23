@@ -11,7 +11,7 @@
 const Where = (() => {
   const $ = s => document.querySelector(s);
   let games = [], mons = [], byKey = {}, data = null, loading = null, honey = null, special = [], regional = null;
-  const sideNotes = {};   // side-game name -> the note shown under its item sources
+  const sideNotes = {};
   let last = null;
 
   const HONEY = "Honey Trees", HONEY_PRE = "Honey Tree: ";
