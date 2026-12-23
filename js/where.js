@@ -16,7 +16,7 @@ const Where = (() => {
 
   const HONEY = "Honey Trees", HONEY_PRE = "Honey Tree: ";
   const WALKER = "PokéWalker", RADAR = "Dream Radar";
-  const SIDE = [WALKER, RADAR];   // side games: their item sources get their own section, and their location rows sort last
+  const SIDE = [WALKER, RADAR];
 
   const METHODS = {
     walk: "Grass / cave / land", surf: "Surfing", "old-rod": "Old Rod", "good-rod": "Good Rod", "super-rod": "Super Rod",
