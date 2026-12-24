@@ -660,7 +660,6 @@ $("#stage").addEventListener("pointerup", e => {
   if (!drag) return;
   const end = pos(e), from = drag.from, b = shapeOf(drag.tool, from, end, drag.ed); drag = null;
   if (isTree(mapId, place)) {
-    // a honey tree is ONE box. A plain click puts a tile-sized box (same size as before, else 7x7) centred on the pointer; a drag draws the box.
     const m = map(), old = boxes(mapId, place)[0], w = old ? old[2] : 7, h = old ? old[3] : 7;
     const click = Math.abs(end[0] - from[0]) < 3 && Math.abs(end[1] - from[1]) < 3;
     const nb = click ? [Math.max(0, Math.min(m.w - w, Math.round(end[0] - w / 2))), Math.max(0, Math.min(m.h - h, Math.round(end[1] - h / 2))), w, h] : b;
