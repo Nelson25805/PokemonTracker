@@ -103,7 +103,7 @@ async function render() {
   const my = ++run, zoom = $("#zoom").value, only = $("#only").value, wide = $("#wide").checked;
   $("#name").disabled = wide;
   const name = wide ? WIDE : $("#name").value;
-  mode = wide ? "wide" : name === DEFAULT ? "normal" : null;     // only the two standard names are comparable
+  mode = wide ? "wide" : name === DEFAULT ? "normal" : null;
   results = {};
   const out = $("#out"), count = { same: 0, changed: 0, new: 0, err: 0 };
   const summary = () => {
