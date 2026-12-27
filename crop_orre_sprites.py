@@ -8,8 +8,7 @@ MAX_SCALE = 12     # don't blow up very tiny sprites more than this
 SS = 3             # supersampling used while smoothing the outline
 
 if not os.path.isdir(BACKUP):
-    shutil.copytree(ROOT, BACKUP)        # originals are kept, so you can rerun safely
-
+    shutil.copytree(ROOT, BACKUP)        
 def smooth(im):
     im = im.crop(im.getbbox())
     w, h = im.size
