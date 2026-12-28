@@ -5,7 +5,7 @@ ROOT = os.path.join("assets", "sprites", "Colosseum-XD")
 BACKUP = ROOT + "-original"
 FIT = 192          # longest side saved; the card shows it at 100px (2x for sharp screens)
 MAX_SCALE = 12     # don't blow up very tiny sprites more than this
-SS = 3             # supersampling used while smoothing the outline
+SS = 3            
 
 if not os.path.isdir(BACKUP):
     shutil.copytree(ROOT, BACKUP)        
