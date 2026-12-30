@@ -3,7 +3,7 @@ from PIL import Image, ImageFilter
 
 ROOT = os.path.join("assets", "sprites", "Colosseum-XD")
 BACKUP = ROOT + "-original"
-FIT = 192          # longest side saved; the card shows it at 100px (2x for sharp screens)
+FIT = 192          
 MAX_SCALE = 12     
 SS = 3            
 
