@@ -15,7 +15,6 @@ def smooth(im):
     s = min(FIT / max(w, h), MAX_SCALE)
     tw, th = max(1, round(w * s)), max(1, round(h * s))
     big = im.convert("RGBa").resize((tw * SS, th * SS), Image.BICUBIC).convert("RGBA")
-    # 2. round off the stair-stepped outline: blur the alpha, then sharpen it again
     r, g, b, a = big.split()
     a = a.filter(ImageFilter.GaussianBlur(0.55 * s * SS))
     a = a.point(lambda v: max(0, min(255, (v - 80) * 255 // 96)))
