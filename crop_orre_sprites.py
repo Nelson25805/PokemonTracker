@@ -14,7 +14,6 @@ def smooth(im):
     w, h = im.size
     s = min(FIT / max(w, h), MAX_SCALE)
     tw, th = max(1, round(w * s)), max(1, round(h * s))
-    # 1. smooth upscale (premultiplied alpha avoids dark fringes at the edges)
     big = im.convert("RGBa").resize((tw * SS, th * SS), Image.BICUBIC).convert("RGBA")
     # 2. round off the stair-stepped outline: blur the alpha, then sharpen it again
     r, g, b, a = big.split()
