@@ -19,7 +19,6 @@ def smooth(im):
     a = a.filter(ImageFilter.GaussianBlur(0.55 * s * SS))
     a = a.point(lambda v: max(0, min(255, (v - 80) * 255 // 96)))
     big = Image.merge("RGBA", (r, g, b, a))
-    # 3. shrink to the final size
     return big.convert("RGBa").resize((tw, th), Image.LANCZOS).convert("RGBA")
 
 for dirpath, _, files in os.walk(BACKUP):
